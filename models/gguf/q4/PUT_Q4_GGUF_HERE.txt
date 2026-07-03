@@ -1,0 +1,1 @@
+﻿Output Q4_K_M dari runtime/llama.cpp/build/bin/Release/llama-quantize.exe ditaruh di sini.

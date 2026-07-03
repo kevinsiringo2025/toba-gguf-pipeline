@@ -1,0 +1,8 @@
+﻿Taruh file safetensors dari Hugging Face di folder ini.
+
+Minimal isi yang dibutuhkan:
+
+- model.safetensors, atau shard model-00001-of-*.safetensors plus model.safetensors.index.json
+- export_config.json
+- toba_vocab_kbbi_2500_new.json
+- toba.py

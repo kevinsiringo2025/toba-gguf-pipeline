@@ -1,0 +1,1 @@
+﻿Output GGUF F16 dari tools/gguf_toba/export_toba_gguf.py ditaruh di sini.

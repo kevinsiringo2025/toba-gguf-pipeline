@@ -1,0 +1,14 @@
+{"name":"simple_horas","text":"Horas"}
+{"name":"leading_space","text":" Horas"}
+{"name":"multiple_spaces","text":"Horas  amang"}
+{"name":"punctuation","text":"Horas, amang!"}
+{"name":"newline","text":"Horas\namang"}
+{"name":"case_and_accent","text":"HORAS \u00e9 \u00e8"}
+{"name":"question_normal","text":"Ise do Sisingamangaraja XII?"}
+{"name":"question_user_typo","text":"Ise do Sisingamagnaraja XII?"}
+{"name":"batak_phrase","text":"Horas amang inang saluhutna"}
+{"name":"specials","text":"<|bos|> Horas <|eos|>"}
+{"name":"inline_math","text":"Rumus $x^2 + y^2$ dohot \\frac{a}{b}"}
+{"name":"display_math_bracket","text":"Nilai \\[ a_i = \\sum x_i \\]"}
+{"name":"paren_math","text":"Fungsi \\( f(x)=x^2 \\) diparsinta"}
+{"name":"currency_not_math","text":"Harga $100 dohot $250"}
